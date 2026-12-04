@@ -1,222 +1,104 @@
+<h1 align="center">Hi, I'm Mihir Pandya</h1>
+<h3 align="center">AI/ML Engineer · Generative AI, NLP &amp; Retrieval Systems</h3>
 
-<h1 align="center">Hi 👋, I'm Mihir Pandya</h1>
-<h3 align="center">ML Engineer | Data Analyst | SWE</h3>
-
-<p align="center"><b>I design and ship ML systems that turn messy data into measurable business impact.</b></p>
-<p align="center"><b>I build LLM/RAG assistants, recommender systems, and analytics that reduce time‑to‑insight and reach production.</b></p>
+<p align="center"><b>Building reliable AI and retrieval systems.</b></p>
+<p align="center">AI Engineer at Saatya Technology LLC · MS Data Science, UT Arlington (4.0/4.0)</p>
 
 <p align="center">
-  <img alt="Role: ML Engineer" src="https://img.shields.io/badge/Role-ML%20Engineer-7C3AED?style=flat&labelColor=1F2937" />
-  <img alt="Role: Data Analyst" src="https://img.shields.io/badge/Role-Data%20Analyst-0EA5E9?style=flat&labelColor=1F2937" />
-  <img alt="Role: SWE" src="https://img.shields.io/badge/Role-SWE-10B981?style=flat&labelColor=1F2937" />
-  <img alt="Availability: Full-time" src="https://img.shields.io/badge/Open%20to-Full--time-3B82F6?style=flat&labelColor=1F2937" />
-  <img alt="Availability: Internship" src="https://img.shields.io/badge/Open%20to-Internship-F59E0B?style=flat&labelColor=1F2937" />
-  <img alt="Work mode: Remote/Hybrid" src="https://img.shields.io/badge/Work-Remote%2FHybrid-64748B?style=flat&labelColor=1F2937" />
- </p>
-
-<!-- Primary Links & Badges -->
-<p align="center">
-  <a href="https://mihir-pandya.netlify.app/" target="_blank" aria-label="Portfolio website">
-    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-%230A66C2.svg?&style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/pandyamihir" target="_blank" aria-label="LinkedIn profile">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://kaggle.com/depayy" target="_blank" aria-label="Kaggle profile">
-    <img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF.svg?&style=for-the-badge&logo=kaggle&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/looophole" target="_blank" aria-label="LeetCode profile">
-    <img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116.svg?&style=for-the-badge&logo=leetcode&logoColor=white" />
-  </a>
+  <img alt="Focus: Applied AI" src="https://img.shields.io/badge/Focus-Applied_AI-67E8F9?style=flat&labelColor=191F23" />
+  <img alt="Focus: RAG and NLP" src="https://img.shields.io/badge/Focus-RAG_%26_NLP-67E8F9?style=flat&labelColor=191F23" />
+  <img alt="Research: Accepted at MECO 2026" src="https://img.shields.io/badge/Research-MECO_2026_Accepted-67E8F9?style=flat&labelColor=191F23" />
 </p>
 
 <p align="center">
-  <a href="mailto:pandya.mihir09@gmail.com" aria-label="Email Mihir"><b>pandya.mihir09@gmail.com</b></a>
+  <a href="https://mihir-pandya.netlify.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/pandyamihir/">LinkedIn</a> ·
+  <a href="mailto:pandya.mihir09@gmail.com">Email</a> ·
+  <a href="https://kaggle.com/depayy">Kaggle</a> ·
+  <a href="https://leetcode.com/looophole">LeetCode</a>
 </p>
 
-<hr/>
+## About
 
+I build and evaluate machine learning, RAG, and NLP systems, from feature engineering and model validation to API deployment. My interests include reliable retrieval, agentic workflows, reproducible experimentation, and the accuracy, latency, robustness, and cost trade-offs behind AI architecture decisions.
 
+## Experience
 
-## 🚀 About Me  
-I'm an **ML Engineer, Data Analyst, and Software Engineer** passionate about transforming raw data into impactful insights and AI-powered solutions.  
-I enjoy solving complex problems using **machine learning, deep learning, and big data tools**.  
+- **AI Engineer · Saatya Technology LLC** — June 2026–Present  
+  Build classification, regression, and clustering models; engineer feature and evaluation pipelines across 100+ datasets; develop enterprise RAG with reproducible retrieval experiments; serve models through validated, monitored APIs and versioned releases.
+- **AI Engineer Intern · Fayble Inc.** — November 2025–May 2026  
+  Built LLM-powered KPI narratives that reduced analyst interpretation time by 60%, real-time reporting across four product surfaces, and a Python caching layer that reduced processing time by 40%.
+- **Data & AI Analyst Intern · Aastha Education and Welfare Society** — March–August 2023  
+  Built an NLP feedback pipeline that cut triage time by 50%, and six Tableau/Power BI dashboards covering 20+ KPIs; reduced report turnaround from 2–3 days to under four hours.
+- **Data Engineer Intern · Hexa Planet Solutions** — March–May 2023  
+  Built analytics-ready REST APIs and optimized MongoDB schemas for analytical queries.
 
-✨ *Fun fact:* I once turned event décor for a college festival into a **data-driven art project** 🎨📊  
+## Selected Projects
 
-<hr/>
+### [Brand Reputation Intelligence Pipeline](https://github.com/Axinion/brand-reputation-pipeline)
 
-## ⚡ TL;DR Highlights
-- Built LLM/RAG tools that cut research lookup time by **70%** across 100+ papers.
-- Shipped DL-based audio recommender with **92%** accuracy and boosted engagement by **40%**.
-- Designed analytics that improved retention insights by **30%** and scaled to 20K+ items.
+A local-first NLP pipeline for auditable sentiment summaries and a read-only reporting API. Includes versioned predictions, transactional SQLite snapshots, data lineage, and reproducible evaluation. Public deployment and model-quality validation remain ongoing.
 
----
+`Python` · `NLP` · `SQLite` · `FastAPI` · `Prefect` · `Docker` · `GitHub Actions`
 
-## 📂 Featured Projects
+### [StockSense AI](https://github.com/Axinion/Stock-Sense-AI/tree/main/stocksense-ai)
 
-### 📚 LLM-Based Research Assistant
-- <b>Problem:</b> Slow, keyword-only discovery across large research corpora.
-- <b>Outcome:</b> Reduced lookup time by **70%** with RAG and semantic search.
-- <b>Stack:</b>
-  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?logo=chainlink&logoColor=white&style=flat" />
-  <img alt="Pinecone" src="https://img.shields.io/badge/Pinecone-00A78F?style=flat&logo=pinecone&logoColor=white" />
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
-  <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" />
-  <img alt="FAISS" src="https://img.shields.io/badge/FAISS-2E3440?style=flat&logo=vectorworks&logoColor=white" />
-- Repo: [genai-paper-reader](https://github.com/Axinion/genai-paper-reader)
+A full-stack market research platform combining FinBERT news sentiment, XGBoost price-direction modeling, and a Groq/Ollama AI assistant. Features SSE streaming, interactive charts, a watchlist, and a SQLite trade journal.
 
-### 🎵 Audio Genre Classifier & Recommender
-- <b>Problem:</b> Cold-start and low-quality music recommendations.
-- <b>Outcome:</b> **92%** accuracy, 0.91 F1; hybrid recsys increased engagement by **40%**.
-- <b>Stack:</b>
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
-  <img alt="Librosa" src="https://img.shields.io/badge/Librosa-3F4F75?style=flat" />
-  <img alt="GTZAN" src="https://img.shields.io/badge/GTZAN-D97706?style=flat" />
-  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" />
-  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white" />
-- Repo: [music-genre-classification](https://github.com/Axinion/music-genre-classification)
+`React` · `FastAPI` · `FinBERT` · `XGBoost` · `Groq` · `Ollama`
 
-### 💼 AI Job Recommendation System
-- <b>Problem:</b> Matching resumes to jobs at scale with limited structure.
-- <b>Outcome:</b> **85%** relevance@Top-5 over 20K+ postings; interactive filtering and resume parsing.
-- <b>Stack:</b>
-  <img alt="FastText" src="https://img.shields.io/badge/FastText-0A66C2?style=flat" />
-  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white" />
-  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" />
-- Repo: [job-recommender](https://github.com/Axinion/job-recommender)
+### [Job Radar](https://github.com/Axinion/job-radar)
 
- 
- ### 🎵 Music Genre Classifier & Recommender
- - Problem: Cold-start and low-quality music recommendations.
- - Outcome: Achieved **92%** accuracy, 0.91 F1; hybrid recsys increased engagement by **40%**.
-  - Stack:
-    <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
-    <img alt="Librosa" src="https://img.shields.io/badge/Librosa-3F4F75?style=flat" />
-    <img alt="GTZAN" src="https://img.shields.io/badge/GTZAN-D97706?style=flat" />
-    <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" />
-    <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white" />
- - Repo: [music-genre-classification](https://github.com/Axinion/music-genre-classification)
+A job discovery and screening pipeline with role-specific fit scoring, SQLite-backed deduplication, and Discord alerts. Uses transparent rules to rank matches and explain fit.
 
- ### 📚 LLM-Based Research Assistant
- - Problem: Slow, keyword-only discovery across large research corpora.
- - Outcome: Reduced lookup time by **70%** with RAG and semantic search.
-  - Stack:
-    <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?logo=chainlink&logoColor=white&style=flat" />
-    <img alt="Pinecone" src="https://img.shields.io/badge/Pinecone-00A78F?style=flat&logo=pinecone&logoColor=white" />
-    <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
-    <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" />
-    <img alt="FAISS" src="https://img.shields.io/badge/FAISS-2E3440?style=flat&logo=vectorworks&logoColor=white" />
- - Repo: [genai-paper-reader](https://github.com/Axinion/genai-paper-reader)
+`Java 25` · `Spring Boot` · `JPA/Hibernate` · `SQLite` · `Discord`
 
+## Research
+
+**A Practical Study of Accuracy-Latency-Robustness Trade-offs between Text-RAG and GraphRAG**  
+Mihir Pandya and Marika Apostolova · The University of Texas at Arlington  
+**Accepted at MECO 2026**
+
+An empirical comparison across accuracy, latency, robustness, and cost, providing a framework for choosing retrieval architectures based on workload and deployment constraints.
+
+## Technical Stack
+
+| Area | Tools and methods |
+| --- | --- |
+| Languages & data | Python, SQL, C++, Java, Pandas, NumPy |
+| ML & NLP | scikit-learn, PyTorch, TensorFlow/Keras, XGBoost, Hugging Face Transformers, model evaluation, calibration, SHAP |
+| LLMs & retrieval | RAG, GraphRAG, LangChain, LangGraph, LlamaIndex, OpenAI, Claude, Gemini, Groq, Ollama, embeddings, hybrid search, re-ranking |
+| APIs & applications | FastAPI, REST APIs, WebSockets, SSE streaming, React, Streamlit |
+| Storage | PostgreSQL, SQLite, MongoDB, Snowflake, FAISS, ChromaDB, Pinecone, Weaviate |
+| MLOps & cloud | Docker, Prefect, GitHub Actions, CI/CD, model versioning, monitoring, AWS |
+| Analytics | Power BI, Tableau, A/B testing, funnel analysis |
+
+## Focus & Learning
+
+- **Advanced LLM systems:** agent orchestration, retrieval evaluation, GraphRAG, reliable generation, and adaptive routing.
+- **Computational astrophysics, data & AI:** learning scientific computing, astronomical data analysis, numerical simulations, and Bayesian inference.
+- **System design:** deepening scalable architecture, distributed systems, database design, caching, queues, and reliability trade-offs.
+
+## Education & Highlights
+
+- **MS, Data Science** — The University of Texas at Arlington · May 2025 · GPA 4.0/4.0
+- **BTech, Computer Engineering** — University of Mumbai · May 2023 · GPA 3.9/4.0
+- **UTA Datathon winner** — among 50+ teams
+- **Generative AI: Prompt Engineering Basics** — IBM
+- **LangChain/LangGraph AI Agents** — Udemy
 
 <details>
-<summary>More Projects</summary>
+<summary>GitHub activity</summary>
 
-- 📊 Sales Analytics Dashboard — Interactive sales trends, churn, demand forecasting; improved retention insights by **30%**.  
-  Stack:
-  <img alt="Tableau" src="https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white" />
-  <img alt="Plotly" src="https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white" />
-  <img alt="Prophet" src="https://img.shields.io/badge/Prophet-6B7280?style=flat" />  
-  Repo: [Sales-Analytics-Dashboard](https://github.com/Axinion/Sales-Analytics-Dashboard)
-
-</details>
-
-<hr/>
-
-## 🔭 What I'm Building Now (Next 30–60 Days)
-
-#### AI-based Stock Market Prediction
-- Focus: Time-series forecasting
-- Progress: Build 20%
-- Tasks:
-  - Data ingestion & cleaning
-  - Feature engineering
-  - Backtesting pipeline
-- Summary: Building predictive models for stock price trends using ML/AI with feature engineering and backtesting.
-
-#### AI-based Ticket Finder & Booking System
-- Focus: NLP + Automation
-- Progress: Testing 70%
-- Tasks:
-  - Scraper + API integration
-  - Pricing model
-  - Auto-booking flow
-- Summary: Creating an intelligent system to discover best ticket options and automate booking using AI and integrations.
-
-<hr/>
-
-## 🛠️ Tech Stack (Core)
-- Languages & Data: Python, SQL, Java, C++
-- ML/AI: scikit-learn, PyTorch, TensorFlow, LangChain
-- Data & Orchestration: Spark, Airflow, dbt
-- Cloud & DevOps: AWS, Docker, Kubernetes, GitHub Actions
-- Viz & BI: Tableau, Power BI, Plotly
-
-<details>
-<summary>Comfort Levels</summary>
-
-- Primary Tools: Python, PyTorch, scikit-learn, LangChain, AWS, Docker
-- Working Knowledge: TensorFlow, Spark, Airflow, Kubernetes, dbt, Tableau, Power BI
+<p align="center">
+  <img alt="Mihir's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=axinion&amp;show_icons=true&amp;bg_color=191F23&amp;title_color=67E8F9&amp;icon_color=67E8F9&amp;text_color=E7EDF0&amp;hide_border=true&amp;cache_seconds=86400" height="160" />
+  <img alt="Most-used languages on GitHub" src="https://github-readme-stats.vercel.app/api/top-langs/?username=axinion&amp;layout=compact&amp;bg_color=191F23&amp;title_color=67E8F9&amp;text_color=E7EDF0&amp;hide_border=true&amp;cache_seconds=86400" height="160" />
+</p>
 
 </details>
 
 ---
 
-## 📜 Certifications
-- IBM Data Science Professional Certificate (Coursera)
-- HackerRank SQL Gold Badge
+Open to AI/ML Engineering, Applied AI, and LLM/RAG opportunities, and collaborations in retrieval systems and LLM evaluation.
 
-<details>
-<summary>In Progress</summary>
-
-- AWS Certified Solutions Architect – Associate
-
-</details>
-
-<hr/>
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=axinion&show_icons=true&theme=tokyonight&cache_seconds=86400" height="160"/>
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=axinion&layout=compact&theme=tokyonight&cache_seconds=86400" height="160"/>
-</p>
-
-
-
-<!-- Activity Graph -->
-<p align="center">
-  <img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=axinion&theme=tokyo-night&hide_border=true&cache_seconds=86400" />
-</p>
-
-<!-- Profile Views -->
-<p align="center">
-  <img alt="Profile views counter" src="https://komarev.com/ghpvc/?username=axinion&label=Profile%20views&color=0e75b6&style=flat" />
-</p>
-
-<hr/>
-
-## ⭐ Highlights
-- Built RAG assistant cutting lookup time by **70%** across 100+ papers.
-- Delivered hybrid recommender with **92%** accuracy; engagement up **40%**.
-- Ran analytics that improved retention insights by **30%**.
-- Processed 20K+ job postings with **85%** relevance@Top-5.
-
-## 🤝 Let’s Connect
-- 💼 [LinkedIn](https://linkedin.com/in/pandyamihir)  
-- 🌐 [Portfolio](https://mihir-pandya.netlify.app/)  
-- 📊 [Kaggle](https://kaggle.com/depayy)  
-- 🧑‍💻 [LeetCode](https://leetcode.com/looophole)  
-
----
-
-<p align="center">
-  ⚡ Lifelong learner | 🚀 Open to collaborations | 🎯 Building AI for real-world impact  
-</p>
-
-<p align="center">
-  <i>“Turning data into stories, and stories into impact.”</i>
-</p>
-
-<p align="center"><b>Looking for SWE roles — email me to collaborate: <a href="mailto:pandya.mihir09@gmail.com">pandya.mihir09@gmail.com</a></b></p>
+[Get in touch](mailto:pandya.mihir09@gmail.com) · [Explore my portfolio](https://mihir-pandya.netlify.app/)

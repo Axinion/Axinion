@@ -1,67 +1,82 @@
-<h1 align="center">Hi, I'm Mihir Pandya</h1>
-<h3 align="center">AI/ML Engineer · Generative AI, NLP &amp; Retrieval Systems</h3>
-
-<p align="center"><b>Building reliable AI and retrieval systems.</b></p>
-<p align="center">AI Engineer at Saatya Technology LLC · MS Data Science, UT Arlington (4.0/4.0)</p>
-
 <p align="center">
-  <img alt="Focus: Applied AI" src="https://img.shields.io/badge/Focus-Applied_AI-67E8F9?style=flat&labelColor=191F23" />
-  <img alt="Focus: RAG and NLP" src="https://img.shields.io/badge/Focus-RAG_%26_NLP-67E8F9?style=flat&labelColor=191F23" />
-  <img alt="Research: Accepted at MECO 2026" src="https://img.shields.io/badge/Research-MECO_2026_Accepted-67E8F9?style=flat&labelColor=191F23" />
+  <img src="assets/profile-banner.svg" alt="Mihir Pandya — building reliable AI and retrieval systems" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://mihir-pandya.netlify.app/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/pandyamihir/">LinkedIn</a> ·
-  <a href="mailto:pandya.mihir09@gmail.com">Email</a> ·
-  <a href="https://kaggle.com/depayy">Kaggle</a> ·
-  <a href="https://leetcode.com/looophole">LeetCode</a>
+  <b>AI Engineer at Saatya Technology LLC</b><br />
+  <sub>MS Data Science · UT Arlington · 4.0/4.0</sub>
 </p>
 
-## About
+<p align="center">
+  <a href="https://mihir-pandya.netlify.app/"><img alt="Explore portfolio" src="https://img.shields.io/badge/Portfolio-67E8F9?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=10232A" /></a>
+  <a href="https://www.linkedin.com/in/pandyamihir/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-202B33?style=for-the-badge&amp;logo=linkedin&amp;logoColor=67E8F9" /></a>
+  <a href="mailto:pandya.mihir09@gmail.com"><img alt="Email Mihir" src="https://img.shields.io/badge/Email-202B33?style=for-the-badge&amp;logo=gmail&amp;logoColor=67E8F9" /></a>
+</p>
 
-I build and evaluate machine learning, RAG, and NLP systems, from feature engineering and model validation to API deployment. My interests include reliable retrieval, agentic workflows, reproducible experimentation, and the accuracy, latency, robustness, and cost trade-offs behind AI architecture decisions.
+---
 
-## Experience
+### A little about me
 
-- **AI Engineer · Saatya Technology LLC** — June 2026–Present  
-  Build classification, regression, and clustering models; engineer feature and evaluation pipelines across 100+ datasets; develop enterprise RAG with reproducible retrieval experiments; serve models through validated, monitored APIs and versioned releases.
-- **AI Engineer Intern · Fayble Inc.** — November 2025–May 2026  
-  Built LLM-powered KPI narratives that reduced analyst interpretation time by 60%, real-time reporting across four product surfaces, and a Python caching layer that reduced processing time by 40%.
-- **Data & AI Analyst Intern · Aastha Education and Welfare Society** — March–August 2023  
-  Built an NLP feedback pipeline that cut triage time by 50%, and six Tableau/Power BI dashboards covering 20+ KPIs; reduced report turnaround from 2–3 days to under four hours.
-- **Data Engineer Intern · Hexa Planet Solutions** — March–May 2023  
-  Built analytics-ready REST APIs and optimized MongoDB schemas for analytical queries.
+I build **machine learning, RAG, and NLP systems**, from feature engineering and model evaluation to API deployment. I care about reliable retrieval, reproducible experiments, and making architecture decisions with evidence.
 
-## Selected Projects
+<table>
+<tr>
+<td width="50%" valign="top">
+<b>ENGINEERING</b><br /><br />
+ML models, enterprise RAG, feature pipelines, and monitored API deployments at <b>Saatya Technology LLC</b>.
+</td>
+<td width="50%" valign="top">
+<b>RESEARCH</b><br /><br />
+Text-RAG vs. GraphRAG across accuracy, latency, robustness, and cost. Paper <b>accepted at MECO 2026</b>.
+</td>
+</tr>
+</table>
 
-### [Brand Reputation Intelligence Pipeline](https://github.com/Axinion/brand-reputation-pipeline)
+### Selected builds
 
-A local-first NLP pipeline for auditable sentiment summaries and a read-only reporting API. Includes versioned predictions, transactional SQLite snapshots, data lineage, and reproducible evaluation. Public deployment and model-quality validation remain ongoing.
+<table>
+<tr><td>
+<h3><a href="https://github.com/Axinion/brand-reputation-pipeline">Brand Reputation Intelligence Pipeline</a></h3>
+<p>Auditable sentiment summaries with versioned predictions, transactional SQLite snapshots, data lineage, and reproducible evaluation.</p>
+<p><code>Python</code> <code>NLP</code> <code>FastAPI</code> <code>SQLite</code> <code>Prefect</code> <code>Docker</code></p>
+<sub>Local-first engineering project · Public deployment and model-quality validation remain ongoing.</sub>
+</td></tr>
+<tr><td>
+<h3><a href="https://github.com/Axinion/Stock-Sense-AI/tree/main/stocksense-ai">StockSense AI</a></h3>
+<p>Market research platform combining FinBERT sentiment, XGBoost price-direction modeling, and a Groq/Ollama assistant with streaming responses, charts, a watchlist, and a trade journal.</p>
+<p><code>React</code> <code>FastAPI</code> <code>FinBERT</code> <code>XGBoost</code> <code>Groq</code> <code>Ollama</code></p>
+</td></tr>
+<tr><td>
+<h3><a href="https://github.com/Axinion/job-radar">Job Radar</a></h3>
+<p>Job discovery and screening with explainable, role-specific fit scoring, SQLite-backed deduplication, and Discord alerts.</p>
+<p><code>Java 25</code> <code>Spring Boot</code> <code>JPA/Hibernate</code> <code>SQLite</code> <code>Discord</code></p>
+</td></tr>
+</table>
 
-`Python` · `NLP` · `SQLite` · `FastAPI` · `Prefect` · `Docker` · `GitHub Actions`
+### Research spotlight
 
-### [StockSense AI](https://github.com/Axinion/Stock-Sense-AI/tree/main/stocksense-ai)
+> **A Practical Study of Accuracy-Latency-Robustness Trade-offs between Text-RAG and GraphRAG**
+>
+> Mihir Pandya & Marika Apostolova · The University of Texas at Arlington<br />
+> **Accepted · MECO 2026**
+>
+> An empirical framework for choosing retrieval architectures based on workload, reliability needs, and deployment constraints.
 
-A full-stack market research platform combining FinBERT news sentiment, XGBoost price-direction modeling, and a Groq/Ollama AI assistant. Features SSE streaming, interactive charts, a watchlist, and a SQLite trade journal.
+### Tools I work with
 
-`React` · `FastAPI` · `FinBERT` · `XGBoost` · `Groq` · `Ollama`
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-202B33?style=flat-square&amp;logo=python&amp;logoColor=67E8F9" />
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-202B33?style=flat-square&amp;logo=pytorch&amp;logoColor=67E8F9" />
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-202B33?style=flat-square&amp;logo=scikitlearn&amp;logoColor=67E8F9" />
+  <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-202B33?style=flat-square&amp;logo=huggingface&amp;logoColor=67E8F9" />
+  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-202B33?style=flat-square&amp;logo=langchain&amp;logoColor=67E8F9" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-202B33?style=flat-square&amp;logo=fastapi&amp;logoColor=67E8F9" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-202B33?style=flat-square&amp;logo=docker&amp;logoColor=67E8F9" />
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-202B33?style=flat-square&amp;logo=githubactions&amp;logoColor=67E8F9" />
+</p>
 
-### [Job Radar](https://github.com/Axinion/job-radar)
-
-A job discovery and screening pipeline with role-specific fit scoring, SQLite-backed deduplication, and Discord alerts. Uses transparent rules to rank matches and explain fit.
-
-`Java 25` · `Spring Boot` · `JPA/Hibernate` · `SQLite` · `Discord`
-
-## Research
-
-**A Practical Study of Accuracy-Latency-Robustness Trade-offs between Text-RAG and GraphRAG**  
-Mihir Pandya and Marika Apostolova · The University of Texas at Arlington  
-**Accepted at MECO 2026**
-
-An empirical comparison across accuracy, latency, robustness, and cost, providing a framework for choosing retrieval architectures based on workload and deployment constraints.
-
-## Technical Stack
+<details>
+<summary><b>Explore the full stack</b></summary>
 
 | Area | Tools and methods |
 | --- | --- |
@@ -73,32 +88,42 @@ An empirical comparison across accuracy, latency, robustness, and cost, providin
 | MLOps & cloud | Docker, Prefect, GitHub Actions, CI/CD, model versioning, monitoring, AWS |
 | Analytics | Power BI, Tableau, A/B testing, funnel analysis |
 
-## Focus & Learning
+</details>
 
-- **Advanced LLM systems:** agent orchestration, retrieval evaluation, GraphRAG, reliable generation, and adaptive routing.
-- **Computational astrophysics, data & AI:** learning scientific computing, astronomical data analysis, numerical simulations, and Bayesian inference.
-- **System design:** deepening scalable architecture, distributed systems, database design, caching, queues, and reliability trade-offs.
+### Focus & learning
 
-## Education & Highlights
-
-- **MS, Data Science** — The University of Texas at Arlington · May 2025 · GPA 4.0/4.0
-- **BTech, Computer Engineering** — University of Mumbai · May 2023 · GPA 3.9/4.0
-- **UTA Datathon winner** — among 50+ teams
-- **Generative AI: Prompt Engineering Basics** — IBM
-- **LangChain/LangGraph AI Agents** — Udemy
+| Exploring | Topics |
+| --- | --- |
+| **Advanced LLM systems** | Agent orchestration, retrieval evaluation, GraphRAG, reliable generation, adaptive routing |
+| **Computational astrophysics, data & AI** | Learning scientific computing, astronomical data analysis, numerical simulations, Bayesian inference |
+| **System design** | Scalable architectures, distributed systems, database design, caching, queues, reliability |
 
 <details>
-<summary>GitHub activity</summary>
+<summary><b>Experience & education</b></summary>
 
-<p align="center">
-  <img alt="Mihir's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=axinion&amp;show_icons=true&amp;bg_color=191F23&amp;title_color=67E8F9&amp;icon_color=67E8F9&amp;text_color=E7EDF0&amp;hide_border=true&amp;cache_seconds=86400" height="160" />
-  <img alt="Most-used languages on GitHub" src="https://github-readme-stats.vercel.app/api/top-langs/?username=axinion&amp;layout=compact&amp;bg_color=191F23&amp;title_color=67E8F9&amp;text_color=E7EDF0&amp;hide_border=true&amp;cache_seconds=86400" height="160" />
-</p>
+- **AI Engineer · Saatya Technology LLC** — June 2026–Present<br />
+  Build ML models and enterprise RAG; engineer feature and evaluation pipelines across 100+ datasets; deliver validated, monitored APIs and versioned releases.
+- **AI Engineer Intern · Fayble Inc.** — November 2025–May 2026<br />
+  Reduced analyst interpretation time by 60%, enabled real-time reporting across four product surfaces, and cut pipeline processing time by 40%.
+- **Data & AI Analyst Intern · Aastha Education and Welfare Society** — March–August 2023<br />
+  Cut feedback triage time by 50%; built six dashboards covering 20+ KPIs; reduced reporting from 2–3 days to under four hours.
+- **Data Engineer Intern · Hexa Planet Solutions** — March–May 2023<br />
+  Built analytics-ready REST APIs and optimized MongoDB schemas.
+
+**MS, Data Science** · UT Arlington · May 2025 · **4.0/4.0**<br />
+**BTech, Computer Engineering** · University of Mumbai · May 2023 · **3.9/4.0**
+
+**UTA Datathon winner** among 50+ teams · **Generative AI: Prompt Engineering Basics**, IBM · **LangChain/LangGraph AI Agents**, Udemy
 
 </details>
 
 ---
 
-Open to AI/ML Engineering, Applied AI, and LLM/RAG opportunities, and collaborations in retrieval systems and LLM evaluation.
-
-[Get in touch](mailto:pandya.mihir09@gmail.com) · [Explore my portfolio](https://mihir-pandya.netlify.app/)
+<p align="center"><b>Let's build something useful.</b></p>
+<p align="center">Open to AI/ML Engineering, Applied AI, and LLM/RAG opportunities and research collaborations.</p>
+<p align="center">
+  <a href="mailto:pandya.mihir09@gmail.com">Email me</a> ·
+  <a href="https://mihir-pandya.netlify.app/">Explore my work</a> ·
+  <a href="https://kaggle.com/depayy">Kaggle</a> ·
+  <a href="https://leetcode.com/looophole">LeetCode</a>
+</p>

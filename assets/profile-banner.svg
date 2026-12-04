@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Mihir Pandya — AI and ML Engineer</title>
+<desc id="desc">Building reliable AI and retrieval systems. A charcoal and cyan systems lab illustration shows data, retrieval, models, and evaluation.</desc>
+<defs>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#88b4c2" stroke-opacity=".075"/></pattern>
+  <radialGradient id="glow"><stop stop-color="#155e75" stop-opacity=".42"/><stop offset="1" stop-color="#11171c" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="360" rx="20" fill="#11171c"/>
+<rect x="1" y="1" width="1198" height="358" rx="19" fill="url(#grid)" stroke="#33464f"/>
+<ellipse cx="955" cy="170" rx="300" ry="230" fill="url(#glow)"/>
+<path d="M48 52H80M48 52V84M1152 308H1120M1152 308V276" fill="none" stroke="#67e8f9" stroke-width="2"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+  <text x="76" y="88" fill="#67e8f9" font-size="15" letter-spacing="2">APPLIED AI / RETRIEVAL / ML SYSTEMS</text>
+  <text x="76" y="164" fill="#edf8fc" font-size="58" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-2">Mihir Pandya</text>
+  <text x="78" y="207" fill="#bed2da" font-size="20">Building reliable AI and retrieval systems.</text>
+  <rect x="78" y="246" width="157" height="34" rx="6" fill="#1c3038" stroke="#3a6572"/>
+  <text x="96" y="268" fill="#a5f3fc" font-size="13">AI / ML ENGINEER</text>
+  <text x="258" y="268" fill="#98aeb8" font-size="13">Python · NLP · RAG · Evaluation</text>
+  <text x="760" y="91" fill="#91aab6" font-size="12" letter-spacing="1.5">SYSTEMS THINKING</text>
+  <path d="M852 143H969V226H852Z" fill="none" stroke="#4b8597" stroke-width="2" stroke-dasharray="5 6"/>
+  <g fill="#19262e" stroke="#467080">
+    <rect x="748" y="121" width="126" height="44" rx="8"/>
+    <rect x="952" y="121" width="156" height="44" rx="8"/>
+    <rect x="748" y="204" width="126" height="44" rx="8"/>
+    <rect x="952" y="204" width="156" height="44" rx="8"/>
+  </g>
+  <g fill="#d5f7ff" font-size="14" text-anchor="middle">
+    <text x="811" y="149">DATA</text><text x="1030" y="149">RETRIEVAL</text>
+    <text x="811" y="232">EVALUATION</text><text x="1030" y="232">MODELS</text>
+  </g>
+  <g fill="#67e8f9"><circle cx="912" cy="143" r="4"/><circle cx="912" cy="226" r="4"/></g>
+  <text x="748" y="285" fill="#91aab6" font-size="12">Build. Measure. Iterate.</text>
+</g>
+</svg>
